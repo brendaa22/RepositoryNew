@@ -1,27 +1,44 @@
-| Integrante   | Rama          | Funcionalidad                                  |
+# Versión del motor
+- Unreal Engine 5.8
+- Proyecto basado en la plantilla XR de Unreal
+# Dependencias
+| Plugin | Para qué |
+|---|---|
+| OpenXR | Base de realidad virtual |
+| OpenXREyeTracker | Seguimiento ocular |
+| OpenXRHandTracking | Seguimiento de manos |
+| PICOController | Mandos de Pico |
+| OculusXR (Meta XR) | Soporte de Meta Quest |
+
+# Instrucciones para abrir y ejecutar
+- Clona el repositorio o haz git pull en la rama que vayas a usar, siempre con Unreal cerrado.
+- Abre el proyecto con MyProject46534.uproject.
+- Abre el nivel /Game/XRFramework/Levels/L_XRTemplate.
+- Para probar en VR sin visor, activa Meta XR Simulator desde el menú Meta XR Simulator de la barra superior y pulsa Play → VR Preview.
+- Con un Quest 3 conectado por Link, usa también VR Preview.
+Para cambiar de rama: guarda, cierra Unreal, cambia de rama y vuelve a abrir el proyecto.
+
+# Controles
+| Control | Acción |
+|---|---|
+| Grip izquierdo / derecho | Agarrar y soltar objetos (notas, coleccionables, palanca, linterna…) |
+| Joystick derecho (adelante y soltar) | Teletransporte |
+| Joystick izquierdo (lados) | Giro por pasos |
+| Botón menú / Y (izq.), B (der.) | Abrir el menú de la mano de la plantilla |
+| Gatillo izq. / der. | Pulsar botones del menú de la mano |
+| Gatillo derecho | Disparar las pistolas de la plantilla |
+| Tocar con la mano | Activar los botones de los acertijos |
+
+
+
+| Integrante   | Que hizo          | Donde se encuentra                         |
 |:------------:|:-------------:|:----------------------------------------------:|
-| Joleth Coxaca|rama-coxca     | Abrir cajones                                  |
-| Andrew Cruz  | feature/ANDREW|Iluminación ambiental, objeto interactivo,bosque|
-|Brenda Rojas  |Brenda         |Acertijo con botones                            |
-|Alan Moreno   |alanrama       |Abrir puertas                                   |
-|Lauren Sanchez|feature/LAUREN |Coleccionable, linterna y  notas                |
+| Joleth Coxaca|Abrir cajones  | No se implemento                               |
+| Andrew Cruz  | Modelar casa y algunos objetos coleccionables, hizo las pistas, coloco la pista de la chimenea, hizo bancos movibles|La cabaña es el terreno principal, los objetos, pistas y bancos estan dispersos en todo el interior de la cabaña|
+|Brenda Rojas  |Programo los coleccionables, los acertijos de botones, acertijo palanca, creo menus|Los coleccionables estan regados por la cabaña,  el acertijo de botones esta en el atico de la cabaña, la palanca se encuentra en la chimenea y los menús en el inicio|
+|Alan Moreno   |Abrir puertas       |No se implemento                                 |
+|Lauren Sanchez|Linterna |En el atico en un cajon             |
 
 
-¿Cómo abrir y probar el nivel?
-
-El nivel se ejecutará desde Unreal Engine mediante el proyecto del videojuego, seleccionando el mapa principal y utilizando la opción de ejecución (Play). Para realizar las pruebas de realidad virtual se utilizará Meta XR Simulator, una herramienta que permite simular el funcionamiento de un visor y sus controles dentro del entorno de desarrollo, sin necesidad de conectar físicamente un dispositivo VR.
-
-¿Cuáles son los controles?
-   
-Los controles se utilizarán mediante la simulación de los mandos de realidad virtual proporcionada por Meta XR Simulator, permitiendo comprobar las acciones que puede realizar el jugador.
-| Control | Funcionalidad |
-|---------|---------------|
-| Joystick izquierdo | Desplazamiento del jugador. |
-| Joystick derecho | Giro de la cámara o del jugador. |
-| Gatillo derecho | Agarrar, sujetar y utilizar objetos. |
-| Gatillo izquierdo | Interactuar con determinados elementos. |
-
-¿Cómo comprobar que los controles funcionan?
-
-Se realizarán pruebas individuales mediante Meta XR Simulator para verificar que cada control responda correctamente. Se comprobará el desplazamiento, la rotación, el movimiento de las manos, la manipulación de objetos, la activación de mecanismos y la resolución de acertijos.
-Una vez verificadas las funciones individuales, se integrarán todas las ramas de programación en una rama principal, desde la cual se ejecutarán conjuntamente para comprobar que trabajen de manera correcta y coordinada.
+GDD
+https://seemly-trowel-c2b.notion.site/Documento-de-dise-o-del-juego-3edf5b79d67380738116e95d0c5650c7
