@@ -42,3 +42,6 @@ Para cambiar de rama: guarda, cierra Unreal, cambia de rama y vuelve a abrir el 
 
 GDD
 https://seemly-trowel-c2b.notion.site/Documento-de-dise-o-del-juego-3edf5b79d67380738116e95d0c5650c7
+
+Link de respaldo
+https://youtu.be/SFUm5nkxDAI
