@@ -34,7 +34,7 @@ Para cambiar de rama: guarda, cierra Unreal, cambia de rama y vuelve a abrir el 
 | Integrante   | Que hizo          | Donde se encuentra                         |
 |:------------:|:-------------:|:----------------------------------------------:|
 | Joleth Coxaca|Abrir cajones  | No se implemento                               |
-| Andrew Cruz  | Modelar casa y algunos objetos coleccionables, hizo las pistas, coloco la pista de la chimenea, hizo bancos movibles|La cabaña es el terreno principal, los objetos, pistas y bancos estan dispersos en todo el interior de la cabaña|
+| Andrew Cruz  | Modelar casa y algunos objetos coleccionables, hizo las pistas, coloco la pista de la chimenea, hizo bancos movibles|La cabaña es el terreno principal, los objetos,sistema de partículas, pistas y bancos estan dispersos en todo el interior de la cabaña|
 |Brenda Rojas  |Programo los coleccionables, los acertijos de botones, acertijo palanca, creo menus|Los coleccionables estan regados por la cabaña,  el acertijo de botones esta en el atico de la cabaña, la palanca se encuentra en la chimenea y los menús en el inicio|
 |Alan Moreno   |Abrir puertas       |No se implemento                                 |
 |Lauren Sanchez|Linterna |En el atico en un cajon             |
